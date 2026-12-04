@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#5e2b40">
+<title>حكاوي - شات حرة</title>
+<meta name="description" content="حكاوي - شات حرة: دردشة عربية مجانية، شات عام وخاص، مستويات وإطارات، وهدايا.">
+<meta property="og:title" content="حكاوي - شات حرة">
+<meta property="og:description" content="دردشة عربية مجانية. الشات العام والخاص مجاني للكل.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+@font-face{font-family:"Readex Pro";font-weight:400;font-style:normal;font-display:swap;src:url("https://fonts.gstatic.com/s/readexpro/v22/LY7kr1HgGtLk8uqWqKVUhw.woff2") format("woff2")}
+
+html,body{margin:0;height:100%}
+body{background:#f3d7e3;font-family:"Readex Pro","Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+.hk-wrap{display:flex;justify-content:center;min-height:100vh;min-height:100dvh}
+.hk{direction:rtl;position:relative;width:100%;max-width:430px;height:100vh;height:100dvh;background:#fff5f9;color:#5e2b40;overflow:hidden;display:flex;flex-direction:column;font-size:15px;line-height:1.5}
+@media(min-width:520px){.hk{box-shadow:0 0 40px rgba(94,43,64,.18)}}
+.hk *{box-sizing:border-box;font-family:inherit}
+:where(.hk) button{cursor:pointer;border:0;font-size:inherit;color:inherit;background:none;padding:0;font-family:inherit}
+:where(.hk) input,:where(.hk) textarea,:where(.hk) select{font-size:15px;color:#5e2b40;font-family:inherit}
+:where(.hk) a{cursor:pointer;color:inherit}
+.hk-top{background:#5e2b40;color:#fff5f9;padding:14px 16px;display:flex;align-items:center;gap:10px;flex:none}
+.hk-top h1{margin:0;font-size:18px;flex:1}
+.hk-ic{width:36px;height:36px;border-radius:50%;background:rgba(255,245,249,.14);display:grid;place-items:center;font-size:17px;position:relative;flex:none}
+.hk-dot{position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:#ef5d92}
+.hk-body{flex:1;overflow-y:auto;padding:14px 14px 18px;-webkit-overflow-scrolling:touch}
+.hk-nav{flex:none;display:flex;background:#fff;border-top:1px solid #f7dbe6}
+.hk-nav button{flex:1;padding:8px 0 9px;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:11px;color:#b98ea0}
+.hk-nav button span:first-child{font-size:20px}
+.hk-nav button.on{color:#5e2b40;font-weight:700}
+.hk-nav button.on span:first-child{background:#ef5d92;border-radius:12px;padding:0 14px}
+.hk-card{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 0 #f7dbe6}
+.hk-btn{display:block;width:100%;padding:13px;border-radius:14px;background:#ef5d92;color:#5e2b40;font-weight:700;text-align:center}
+.hk-btn.dark{background:#5e2b40;color:#fff5f9}
+.hk-btn.ghost{background:transparent;border:2px solid #5e2b40}
+.hk-btn.sm{width:auto;display:inline-block;padding:7px 14px;border-radius:12px;font-size:14px}
+.hk-btn[disabled]{opacity:.45}
+.hk-in{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid #efc2d4;background:#fff;margin-bottom:10px;direction:rtl}
+.hk-in:focus{outline:2px solid #ef5d92;border-color:#ef5d92}
+.hk-av{line-height:1;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;flex:none;font-size:18px;position:relative;overflow:visible}
+.hk-av.sm{width:34px;height:34px;font-size:14px}
+.hk-av.lg{width:84px;height:84px;font-size:38px}
+.hk-av img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.hk-row{display:flex;align-items:center;gap:12px}
+.hk-grow{flex:1;min-width:0}
+.hk-sub{color:#a06b7f;font-size:13px}
+.hk-chip{display:inline-block;padding:3px 10px;border-radius:20px;background:#ffe0ec;font-size:12px;margin-left:4px}
+.hk-chip.amb{background:#ef5d9233}
+.hk-chip.btn{padding:7px 14px;background:#fff;border:1.5px solid #efc2d4;font-size:13px;margin:0 0 6px 6px;white-space:nowrap}
+.hk-chip.btn.on{background:#5e2b40;color:#fff5f9;border-color:#5e2b40}
+.hk-badge{color:#1b9aaa;font-size:14px}
+.hk-list>div{padding:10px 4px;border-bottom:1px solid #f7dbe6}
+.hk-stories{display:flex;gap:12px;overflow-x:auto;padding-bottom:10px;margin-bottom:6px}
+.hk-story{flex:none;text-align:center;font-size:12px;width:60px;cursor:pointer}
+.hk-story .hk-av{margin:0 auto 5px}
+.hk-ad{background:repeating-linear-gradient(45deg,#ffe3ee,#ffe3ee 10px,#ffd2e2 10px,#ffd2e2 20px);border-radius:12px;padding:10px;font-size:13px;display:flex;gap:8px;align-items:center;margin-bottom:12px}
+.hk-chat{display:flex;flex-direction:column;height:100%}
+.hk-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;background:#fff5f9}
+.hk-m{max-width:78%;padding:8px 12px;border-radius:16px;font-size:15px;word-break:break-word}
+.hk-m.me{align-self:flex-start;background:#5e2b40;color:#fff5f9;border-bottom-right-radius:4px}
+.hk-m.them{align-self:flex-end;background:#fff;border-bottom-left-radius:4px}
+.hk-m small{display:block;font-size:11px;opacity:.65;margin-top:2px}
+.hk-compose{flex:none;display:flex;gap:8px;padding:10px;background:#fff;border-top:1px solid #f7dbe6;align-items:center}
+.hk-compose input{flex:1;padding:11px 14px;border-radius:22px;border:1.5px solid #efc2d4;direction:rtl;min-width:0}
+.hk-send{width:42px;height:42px;border-radius:50%;background:#ef5d92;display:grid;place-items:center;font-size:18px;flex:none}
+.hk-thumb{width:150px;height:110px;border-radius:12px;display:grid;place-items:center;font-size:42px;position:relative;margin-bottom:4px;cursor:pointer}
+.hk-media{max-width:100%;border-radius:12px;display:block;margin-bottom:4px}
+.hk-cover{background:#3b1a28;color:#fff5f9;border-radius:14px;padding:14px 12px;text-align:center;min-width:190px;margin-bottom:4px}
+.hk-over{position:absolute;inset:0;background:rgba(62,26,43,.55);z-index:20;display:flex;align-items:flex-end}
+.hk-over.mid{align-items:center;justify-content:center}
+.hk-sheet{background:#fff5f9;width:100%;border-radius:22px 22px 0 0;padding:18px 16px 22px;max-height:88%;overflow-y:auto}
+.hk-sheet h3{margin:0 0 10px;font-size:17px}
+.hk-sheet .opt{display:block;width:100%;text-align:right;padding:13px 6px;border-bottom:1px solid #f7dbe6}
+.hk-toast{position:absolute;bottom:84px;left:50%;transform:translateX(-50%);background:#5e2b40;color:#fff5f9;padding:10px 16px;border-radius:20px;z-index:40;font-size:14px;max-width:88%;text-align:center}
+.hk-welcome{flex:1;background:linear-gradient(170deg,#5e2b40 0%,#9c4a63 70%,#ef5d92 140%);color:#fff5f9;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;text-align:center}
+.hk-welcome h1{font-size:34px;margin:14px 0 4px}
+.hk-welcome .hk-btn{max-width:280px;margin:0 auto}
+.hk-pts{background:#5e2b40;color:#fff5f9;border-radius:16px;padding:16px;text-align:center;margin-bottom:12px}
+.hk-pts b{font-size:34px;color:#ef5d92;display:block}
+.hk-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hk-pack{background:#fff;border-radius:14px;padding:12px;text-align:center;border:1.5px solid #f7dbe6}
+.hk-rank{border-radius:16px;padding:14px;margin-bottom:10px;border:2px solid #f7dbe6;background:#fff}
+.hk-rank.cur{border-color:#ef5d92}
+.hk-rank ul{margin:6px 0;padding:0 18px;font-size:14px}
+.hk-tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px;padding-bottom:4px}
+.hk-stat{background:#fff;border-radius:14px;padding:12px;text-align:center}
+.hk-stat b{display:block;font-size:22px}
+.hk-sw{width:46px;height:26px;border-radius:14px;background:#e2aec2;position:relative;flex:none;transition:.2s}
+.hk-sw::after{content:"";position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}
+.hk-sw.on{background:#ef5d92}.hk-sw.on::after{right:23px}
+.hk-err{color:#b3261e;font-size:13px;margin:-4px 0 8px;min-height:16px}
+.hk-note{background:#5e2b400d;border-radius:12px;padding:8px 12px;font-size:13px;margin-bottom:10px}
+
+/* levels, frames, photos */
+.hk-phemoji{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;font-size:24px}
+.hk-av.lg .hk-phemoji{font-size:40px}
+.hk-av.sm .hk-phemoji{font-size:16px}
+.hk-lv{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);background:#5e2b40;color:#fff5f9;font-size:10px;font-style:normal;border-radius:9px;padding:1px 7px;border:1.5px solid #fff5f9;white-space:nowrap}
+@keyframes hkPulse{0%,100%{box-shadow:0 0 0 3px #ef5d92,0 0 0 6px #ffd166,0 0 14px 2px #ef5d9299}50%{box-shadow:0 0 0 4px #ffd166,0 0 0 8px #ef5d92,0 0 24px 8px #ffd16688}}
+@keyframes hkTw{0%,100%{opacity:.35;transform:scale(.85) rotate(-8deg)}50%{opacity:1;transform:scale(1.15) rotate(8deg)}}
+@keyframes hkZoom{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes hkShine{to{background-position:300% 0}}
+.hk-av.anim{animation:hkPulse 2.6s ease-in-out infinite}
+.hk-av.anim::after{content:"✨";position:absolute;top:-12px;right:-8px;font-size:13px;animation:hkTw 2s ease-in-out infinite}
+.hk-av.anim img,.hk-av.anim .hk-phemoji{animation:hkZoom 4s ease-in-out infinite}
+.nm3{color:#b8860b;font-weight:800}
+.nm6{background:linear-gradient(90deg,#ef5d92,#6ad0ff);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.nm8{color:#8e5bd0;font-weight:800;text-shadow:0 0 8px #8e5bd055}
+.nm9{color:#e2670f;font-weight:800;text-shadow:0 0 10px #ff8a3d66}
+.nm100{background:linear-gradient(90deg,#c2314f,#b8860b,#2e6fb5,#8e5bd0,#c2314f);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900;animation:hkShine 3s linear infinite}
+.hk-lvhead{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#5e2b40,#9c4a63);color:#fff5f9;border-radius:18px;padding:16px;margin-bottom:12px}
+.hk-lvnum{font-size:30px;font-weight:800;line-height:1.15}
+.hk-lvnum span{font-size:13px;opacity:.7;font-weight:400}
+.hk-tname{font-weight:800}
+.hk-xp{height:10px;border-radius:6px;background:#f7dbe6;overflow:hidden}
+.hk-xp>div{height:100%;background:linear-gradient(90deg,#ef5d92,#c77dff);border-radius:6px;transition:width .3s}
+.hk-tier{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:10px 12px;margin-bottom:8px;border:1.5px solid #f7dbe6}
+.hk-tier.cur{border-color:#ef5d92;box-shadow:0 0 0 3px #ef5d9222}
+.hk-tier.lock{opacity:.55}
+
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script>
+/* =====================================================================
+   حكاوي - شات حرة  |  Hakawy web app (trial)
+   ملف واحد: الإعدادات + كل الشاشات. بيتقرأ من فوق لتحت.
+   ===================================================================== */
+
+const CONFIG = {
+  SUPABASE_URL: "https://hpidbgamjpracpupnmsr.supabase.co",   /* مثال: https://xxxx.supabase.co */
+  SUPABASE_KEY: "sb_publishable_q0dfpWvJ-VTDrBOOmp56VA_4ZdKswlD",   /* publishable key (مش secret) */
+};
+
+const RESERVED = ['admin', 'ادمن', 'دعم', 'مشرف', 'support', 'help', 'hakawy', 'حكاوي'];
+const COUNTRIES = ['مصر', 'السعودية', 'الإمارات', 'المغرب', 'تونس', 'الأردن', 'الجزائر', 'العراق', 'الكويت', 'قطر', 'أخرى'];
+const INTERESTS = ['موسيقى', 'كورة', 'ألعاب', 'سفر', 'دراسة', 'أفلام', 'قهوة'];
+const GIFTS = [
+  { k: 'rose', n: 'وردة', i: '🌹', p: 5 },
+  { k: 'coffee', n: 'قهوة', i: '☕', p: 10 },
+  { k: 'heart', n: 'قلب', i: '💜', p: 20 },
+  { k: 'crown', n: 'تاج', i: '👑', p: 100 },
+];
+const REASONS = ['محتوى مسيء أو جارح', 'إزعاج أو سبام', 'نصب أو احتيال', 'ترويج لتطبيقات خارجية', 'صورة أو فيديو غير لائق', 'حساب وهمي', 'يبدو قاصر'];
+const TIERS = [
+  { id: 't1', n: 'برونز', from: 1, to: 10, note: '' },
+  { id: 't2', n: 'فضي', from: 11, to: 20, note: '' },
+  { id: 't3', n: 'ذهبي', from: 21, to: 30, note: 'الاسم بيبقى ذهبي' },
+  { id: 't4', n: 'زمردي', from: 31, to: 40, note: '' },
+  { id: 't5', n: 'ياقوت', from: 41, to: 50, note: 'من هنا اللينكات مسموحة' },
+  { id: 't6', n: 'ماسي', from: 51, to: 60, note: 'الاسم متدرج ولامع' },
+  { id: 't7', n: 'بلاتيني', from: 61, to: 70, note: '' },
+  { id: 't8', n: 'ملكي', from: 71, to: 80, note: 'الاسم بتوهج بنفسجي' },
+  { id: 't9', n: 'أسطوري', from: 81, to: 90, note: 'الاسم ناري متوهج' },
+  { id: 't10', n: 'أسطوري +', from: 91, to: 99, note: 'إطار نابض' },
+  { id: 't100', n: 'التاج', from: 100, to: 100, note: 'إطار متحرك + اسم متدرج' },
+];
+const RANK_NAMES = { free: 'مجاني', silver: 'فضي', gold: 'ذهبي', diamond: 'ماسي' };
+const RANK_ICON = { free: '🆓', silver: '🥈', gold: '🥇', diamond: '💎' };
+const RANK_FEATS = {
+  free: ['الشات العام والخاص مجاني', 'إعلانات'],
+  silver: ['بدون إعلانات', 'إخفاء آخر ظهور'],
+  gold: ['كل مميزات الفضي', 'مكالمات صوتية', 'إنشاء غرف', 'أولوية الظهور في "أشخاص"'],
+  diamond: ['كل مميزات الذهبي', 'إطار مميز حوالين الصورة', 'هدايا حصرية', 'دعم أولوية'],
+};
+const SCAM_RE = /(فودافون\s*كاش|انستا\s*باي|ابعتلي\s*رصيد|كارت\s*شحن|تحويل\s*فلوس|instapay|vodafone\s*cash)/i;
+const LINK_RE = /(https?:\/\/|www\.|t\.me|@[a-z0-9_.]{3,}|([0-9٠-٩][\s.\-]*){8,}|واتس|واتساب|تليجرام|تيليجرام|سناب|whatsapp|telegram|snapchat|[a-z0-9-]+\.(com|net|org|io|me|app|ly|co|eg|info|xyz|link|site|online))/i;
+const FRAMES = {
+  t1: ['#c98a63', '#f3d3bb', 0], t2: ['#b9c0c9', '#f4f8fc', 2], t3: ['#d4af37', '#fff1b8', 4],
+  t4: ['#2f9e6b', '#b9f0d4', 6], t5: ['#c2314f', '#ffc2cf', 8], t6: ['#6ad0ff', '#eafcff', 10],
+  t7: ['#cfd8e3', '#8e5bd0', 12], t8: ['#8e5bd0', '#ffd166', 14], t9: ['#ff8a3d', '#ffd166', 18],
+  t10: ['#ef5d92', '#ffd166', 22], t100: ['#ef5d92', '#6ad0ff', 26],
+};
+
+/* ---------------- helpers ---------------- */
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const levelOf = (xp) => Math.max(1, Math.min(100, 1 + Math.floor((xp || 0) / Math.max(1, S.cfg?.xp_per_level || 20))));
+const tierOf = (lv) => TIERS.find((t) => lv >= t.from && lv <= t.to) || TIERS[0];
+const nameClass = (lv) => (lv >= 100 ? 'nm100' : lv >= 81 ? 'nm9' : lv >= 71 ? 'nm8' : lv >= 51 ? 'nm6' : lv >= 21 ? 'nm3' : '');
+const frameStyle = (lv) => {
+  const t = tierOf(lv), f = FRAMES[t.id];
+  const w = 2 + Math.min(2, Math.floor((lv - t.from) / 4));
+  return `box-shadow:0 0 0 ${w}px ${f[0]},0 0 0 ${w + 2}px ${f[1]},0 0 ${f[2]}px ${f[0]}66`;
+};
+const avatarColors = ['#6b4fd8', '#d9822b', '#1b9aaa', '#c2475f', '#3f8f5a', '#8a5fb0'];
+const avatar = (p, cls = '') => {
+  if (!p) return `<div class="hk-av ${cls}"></div>`;
+  const lv = levelOf(p.xp);
+  const inner = p.avatar_url
+    ? `<img src="${esc(p.avatar_url)}" alt="">`
+    : p.avatar_emoji
+      ? `<span class="hk-phemoji">${esc(p.avatar_emoji)}</span>`
+      : esc((p.username || '?')[0]);
+  const bg = p.avatar_emoji ? 'linear-gradient(135deg,#ef5d92,#c77dff)' : avatarColors[(p.username || 'a').charCodeAt(0) % avatarColors.length];
+  return `<div class="hk-av ${cls} ${tierOf(lv).id}${lv >= 100 ? ' anim' : ''}" style="background:${bg};${frameStyle(lv)}">${inner}${cls.includes('lg') ? `<i class="hk-lv">${lv}</i>` : ''}</div>`;
+};
+const nameHTML = (p) => `<b class="${nameClass(levelOf(p.xp))}">${esc(p.username)}</b>`;
+const timeAgo = (iso) => {
+  const d = (Date.now() - new Date(iso).getTime()) / 1000;
+  if (d < 60) return 'الآن';
+  if (d < 3600) return `قبل ${Math.floor(d / 60)} دقيقة`;
+  if (d < 86400) return `قبل ${Math.floor(d / 3600)} ساعة`;
+  if (d < 172800) return 'امبارح';
+  return `قبل ${Math.floor(d / 86400)} يوم`;
+};
+const clock = (iso) => new Date(iso).toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' });
+const toast = (m) => { S.toast = m; paint(); clearTimeout(S._t); S._t = setTimeout(() => { S.toast = ''; paint(); }, 2600); };
+const errText = (e) => {
+  const m = String((e && (e.message || e.error_description || e)) || '');
+  if (m.includes('blocked_soft')) return 'الرسالة ما اتبعتتش: فيها لينك أو رقم أو يوزر أو طلب فلوس ممنوع على مستواك.';
+  if (m.includes('scam_blocked')) return 'الرسالة اتحجبت: ممنوع طلب أو تحويل فلوس على الشات. ما تحوّلش فلوس لحد هنا.';
+  if (m.includes('link_blocked')) return 'اللينكات والأرقام واليوزرات وأسماء التطبيقات للمستوى 50 وأعلى بس. الرسالة ما اتبعتتش وانت مكتوم دقيقة.';
+  if (m.includes('muted:')) return 'أنت مكتوم. باقي ' + m.split('muted:')[1].split(/\s/)[0] + ' ثانية';
+  if (m.includes('no_points:')) return 'نقاطك مش كفاية. شوف إعلان أو اشتري نقاط.';
+  if (m.includes('chat_limit:')) return 'وصلت حد المحادثات الجديدة النهاردة (' + m.split('chat_limit:')[1].split(/\s/)[0] + '). جرّب بكره.';
+  if (m.includes('need_verified')) return 'الحساب ده بيقبل رسايل من الحسابات الموثقة بس.';
+  if (m.includes('blocked')) return 'مش متاح.';
+  if (m.includes('banned')) return 'الحساب ده محظور.';
+  if (m.includes('video_long')) return 'الفيديو أطول من المسموح.';
+  if (m.includes('device_limit')) return 'الجهاز ده عليه 3 حسابات بالفعل.';
+  if (m.includes('username_reserved')) return 'الاسم ده محجوز.';
+  if (m.includes('username_chars') || m.includes('username_length')) return 'اسم المستخدم 3 حروف على الأقل، بدون مسافات أو رموز غير _ و .';
+  if (m.includes('age_19')) return 'التطبيق للي سنهم 19 سنة وأكتر.';
+  if (m.includes('ad_wait:')) return 'استنى ' + m.split('ad_wait:')[1].split(/\s/)[0] + ' ثانية قبل إعلان تاني.';
+  if (m.includes('ad_limit')) return 'وصلت حد الإعلانات النهاردة.';
+  if (m.includes('duplicate') || m.includes('23505')) return 'الاسم ده محجوز.';
+  if (m.includes('Invalid login')) return 'الاسم أو الباسورد غلط.';
+  if (m.includes('Email not confirmed')) return 'الإعداد ناقص: اقفل تأكيد الإيميل من إعدادات سوبابيز.';
+  return 'حصلت مشكلة: ' + m.slice(0, 120);
+};
+
+/* ---------------- state ---------------- */
+const S = {
+  screen: 'loading', tab: 'people', me: null, cfg: null, people: [], posts: [],
+  convs: [], convId: null, other: null, messages: [], blocks: [],
+  admin: false, adminTab: 'reports', reports: [], filterLog: [], stats: null, adminPeople: [],
+  sheet: null, toast: '', mock: false, busy: false, media: null, q: '', fCountry: 'الكل', fInterest: 'الكل',
+  publicTerms: false, chatMenu: false,
+};
+
+/* ---------------- supabase / api ---------------- */
+let sb = null;
+const hasBackend = () => !!(CONFIG.SUPABASE_URL && CONFIG.SUPABASE_KEY);
+const emailFor = async (u) => {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(u.trim().toLowerCase()));
+  const hex = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  return 'h' + hex.slice(0, 32) + '@hakawy.app';
+};
+const deviceId = () => {
+  let d = localStorage.getItem('hk_device');
+  if (!d) { d = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2)); localStorage.setItem('hk_device', d); }
+  return d;
+};
+
+const api = {
+  async boot() {
+    if (!hasBackend()) { mockApi.boot(); paint(); return; }
+    if (!window.supabase) { S.screen = 'welcome'; toast('مش قادر أحمّل مكتبة سوبابيز. اتأكد من النت وجرب تاني.'); return; }
+    sb = window.supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_KEY);
+    let data = null;
+    try {
+      data = await Promise.race([
+        sb.auth.getSession(),
+        new Promise((r) => setTimeout(() => r(null), 9000)),
+      ]);
+    } catch (e) { data = null; }
+    if (data && data.data && data.data.session) return loadSession();
+    S.screen = 'welcome';
+  },
+  async signup({ username, password, age, country }) {
+    if (!hasBackend()) return mockApi.signup({ username, password, age, country });
+    const email = await emailFor(username);
+    const { data: taken } = await sb.from('hk_people').select('id').ilike('username', username).limit(1);
+    if (taken && taken.length) throw new Error('الاسم ده محجوز');
+    const { data, error } = await sb.auth.signUp({ email, password });
+    if (error) throw error;
+    if (!data.session) {
+      // لو المشروع لسه بيطلب تأكيد إيميل، بنجرب الدخول على طول (بيشتغل لو الحساب اتأكد)
+      const { error: e3 } = await sb.auth.signInWithPassword({ email, password });
+      if (e3) throw new Error('Email not confirmed');
+    }
+    const uid = data.user.id;
+    const { error: e2 } = await sb.from('hk_profiles').insert({ id: uid, username: username.trim(), age: Number(age), country, device_id: deviceId() });
+    if (e2) { await sb.auth.signOut(); throw e2; }
+    await sb.from('hk_devices').insert({ device_id: deviceId(), user_id: uid }).then(() => {}, () => {});
+    return loadSession();
+  },
+  async completeProfile({ username, age, country }) {
+    if (!hasBackend()) return;
+    const uid = S.uid;
+    const { error } = await sb.from('hk_profiles').insert({ id: uid, username: username.trim(), age: Number(age), country, device_id: deviceId() });
+    if (error) throw error;
+    return loadSession();
+  },
+  async login({ username, password }) {
+    if (!hasBackend()) return mockApi.login({ username, password });
+    const email = await emailFor(username);
+    const { error } = await sb.auth.signInWithPassword({ email, password });
+    if (error) throw error;
+    return loadSession();
+  },
+  async logout() {
+    if (!hasBackend()) { return mockApi.logout(); }
+    await sb.auth.signOut();
+    S.me = null; S.screen = 'welcome'; paint();
+  },
+  async touch() {
+    if (!hasBackend() || !S.uid) return;
+    sb.from('hk_profiles').update({ last_seen: new Date().toISOString() }).eq('id', S.uid).then(() => {}, () => {});
+  },
+  async loadConfig() {
+    if (!hasBackend()) return mockApi.cfg();
+    const { data } = await sb.from('hk_config').select('data').eq('id', 1).single();
+    S.cfg = data ? data.data : {};
+    S.cfg.xp_per_level = S.cfg.xp_per_level || 20;
+  },
+  async loadPeople() {
+    if (!hasBackend()) return mockApi.people();
+    const { data } = await sb.from('hk_people').select('*').order('xp', { ascending: false }).limit(120);
+    S.people = data || [];
+  },
+  async loadFeed() {
+    if (!hasBackend()) return mockApi.feed();
+    const { data } = await sb.from('hk_posts').select('*').eq('hidden', false).order('id', { ascending: false }).limit(60);
+    S.posts = data || [];
+  },
+  async loadBlocks() {
+    if (!hasBackend()) return;
+    const { data } = await sb.from('hk_blocks').select('blocked').eq('blocker', S.uid);
+    S.blocks = (data || []).map((r) => r.blocked);
+  },
+  async loadConvs() {
+    if (!hasBackend()) return mockApi.convs();
+    const { data } = await sb.from('hk_conversations').select('*');
+    const list = data || [];
+    if (!list.length) { S.convs = []; return; }
+    const ids = list.map((c) => c.id);
+    const { data: msgs } = await sb.from('hk_messages').select('*').in('conversation_id', ids).eq('hidden', false).order('id', { ascending: false }).limit(300);
+    S.convs = list.map((c) => {
+      const other = c.user_a === S.uid ? c.user_b : c.user_a;
+      const last = (msgs || []).find((m) => m.conversation_id === c.id) || null;
+      return { ...c, other, last };
+    }).sort((a, b) => ((b.last?.id || 0) - (a.last?.id || 0)));
+  },
+  async openChat(otherId) {
+    if (!hasBackend()) return mockApi.openChat(otherId);
+    const { data, error } = await sb.rpc('hk_open_chat', { p_other: otherId });
+    if (error) throw error;
+    S.convId = data; S.other = S.people.find((p) => p.id === otherId) || null;
+    await api.loadMessages();
+    S.screen = 'chat'; paint();
+  },
+  async loadMessages() {
+    if (!hasBackend()) return mockApi.messages(S.convId);
+    const { data } = await sb.from('hk_messages').select('*').eq('conversation_id', S.convId).order('id', { ascending: true }).limit(300);
+    S.messages = (data || []).filter((m) => !m.hidden || m.sender === S.uid);
+  },
+  async sendMessage(payload) {
+    if (!hasBackend()) return mockApi.sendMessage(payload);
+    const { data, error } = await sb.rpc('hk_send_message', {
+      p_conv: S.convId, p_body: payload.body || '', p_kind: payload.kind || 'text',
+      p_media: payload.media || null, p_seconds: payload.seconds || null, p_gift: payload.gift || null,
+    });
+    if (error) throw error;
+    if (!data) throw new Error('blocked_soft');
+    S.messages.push(data);
+  },
+  async sendPost(payload) {
+    if (!hasBackend()) return mockApi.sendPost(payload);
+    const { data, error } = await sb.rpc('hk_send_post', {
+      p_body: payload.body || '', p_kind: payload.kind || 'text',
+      p_media: payload.media || null, p_seconds: payload.seconds || null,
+    });
+    if (error) throw error;
+    if (!data) throw new Error('blocked_soft');
+    S.posts.unshift(data);
+  },
+  async watchAd() {
+    if (!hasBackend()) return mockApi.watchAd();
+    const { data, error } = await sb.rpc('hk_watch_ad');
+    if (error) throw error;
+    S.me.points = data.points;
+    return data;
+  },
+  async report(kind, id, reason) {
+    if (!hasBackend()) { toast('تم إرسال البلاغ'); return; }
+    const { error } = await sb.from('hk_reports').insert({ reporter: S.uid, target_kind: kind, target_id: String(id), reason });
+    if (error) throw error;
+  },
+  async block(id) {
+    if (!hasBackend()) { S.blocks.push(id); return; }
+    const { error } = await sb.from('hk_blocks').insert({ blocker: S.uid, blocked: id });
+    if (error) throw error;
+    S.blocks.push(id);
+  },
+  async unblock(id) {
+    if (!hasBackend()) { S.blocks = S.blocks.filter((b) => b !== id); return; }
+    await sb.from('hk_blocks').delete().eq('blocker', S.uid).eq('blocked', id);
+    S.blocks = S.blocks.filter((b) => b !== id);
+  },
+  async saveSettings(patch) {
+    S.me.settings = { ...(S.me.settings || {}), ...patch };
+    if (!hasBackend()) return;
+    const { error } = await sb.from('hk_profiles').update({ settings: S.me.settings }).eq('id', S.uid);
+    if (error) throw error;
+  },
+  async saveProfile(patch) {
+    if (!hasBackend()) { Object.assign(S.me, patch); return; }
+    const { error } = await sb.from('hk_profiles').update(patch).eq('id', S.uid);
+    if (error) throw error;
+    Object.assign(S.me, patch);
+  },
+  async upload(file, seconds) {
+    if (!hasBackend()) return { url: URL.createObjectURL(file), kind: file.type.startsWith('video') ? 'video' : 'image', seconds };
+    const ext = (file.name.split('.').pop() || 'bin').toLowerCase().slice(0, 5);
+    const path = `${S.uid}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
+    const { error } = await sb.storage.from('hk-media').upload(path, file, { contentType: file.type, upsert: false });
+    if (error) throw error;
+    const { data } = sb.storage.from('hk-media').getPublicUrl(path);
+    return { url: data.publicUrl, kind: file.type.startsWith('video') ? 'video' : 'image', seconds };
+  },
+  async adminStats() {
+    if (!hasBackend()) return mockApi.adminStats();
+    const { data, error } = await sb.rpc('hk_admin_stats');
+    if (error) throw error;
+    S.stats = data;
+  },
+  async adminReports() {
+    if (!hasBackend()) return mockApi.adminReports();
+    const { data } = await sb.from('hk_reports').select('*').eq('status', 'open').order('id', { ascending: false }).limit(80);
+    S.reports = data || [];
+  },
+  async adminFilterLog() {
+    if (!hasBackend()) return mockApi.filterLog();
+    const { data } = await sb.from('hk_filter_log').select('*').order('id', { ascending: false }).limit(80);
+    S.filterLog = data || [];
+  },
+  async adminPeople() {
+    if (!hasBackend()) return;
+    const { data } = await sb.from('hk_people').select('*').order('created_at', { ascending: false }).limit(100);
+    S.adminPeople = data || [];
+  },
+  async adminAction(reportId, action, minutes) {
+    if (!hasBackend()) return mockApi.adminAction(reportId, action);
+    const { error } = await sb.rpc('hk_admin_action', { p_report: reportId, p_action: action, p_minutes: minutes || null });
+    if (error) throw error;
+  },
+  async adminGrant(userId, rank, level, verify) {
+    if (!hasBackend()) return;
+    const { error } = await sb.rpc('hk_admin_grant', { p_user: userId, p_rank: rank || null, p_level: level || null, p_verify: verify === undefined ? null : verify });
+    if (error) throw error;
+  },
+  async adminSetConfig(patch) {
+    if (!hasBackend()) { Object.assign(S.cfg, patch); return; }
+    const { data, error } = await sb.rpc('hk_admin_set_config', { p_data: patch });
+    if (error) throw error;
+    S.cfg = data;
+  },
+};
+
+/* ---------------- mock (معاينة محلية بس: لما مفيش Supabase) ---------------- */
+const MOCK_USERS = [
+  { id: 'u1', username: 'نور', age: 24, country: 'مصر', interests: ['موسيقى', 'سفر'], bio: 'بحب القهوة والسهر', xp: 660, rank: 'gold', verified: false, created_at: new Date(Date.now() - 9e7).toISOString(), last_seen: new Date().toISOString(), avatar_emoji: '☕' },
+  { id: 'u2', username: 'أحمد', age: 27, country: 'مصر', interests: ['كورة', 'ألعاب'], bio: 'اسكندراني وبحب الكورة', xp: 220, rank: 'free', verified: false, created_at: new Date(Date.now() - 5e8).toISOString(), last_seen: new Date().toISOString(), avatar_emoji: '😎' },
+  { id: 'u3', username: 'ليلى', age: 22, country: 'المغرب', interests: ['دراسة', 'سفر'], bio: 'Salam!', xp: 420, rank: 'silver', verified: true, created_at: new Date(Date.now() - 3e8).toISOString(), last_seen: new Date().toISOString() },
+  { id: 'u4', username: 'سارة', age: 29, country: 'الإمارات', interests: ['موسيقى', 'ألعاب'], bio: 'Dubai life', xp: 1160, rank: 'diamond', verified: true, created_at: new Date(Date.now() - 2e8).toISOString(), last_seen: new Date().toISOString(), avatar_emoji: '🌸' },
+  { id: 'u5', username: 'عمر', age: 31, country: 'السعودية', interests: ['كورة', 'سيارات'], bio: 'هلا والله', xp: 160, rank: 'free', verified: false, created_at: new Date(Date.now() - 4e7).toISOString(), last_seen: new Date().toISOString() },
+];
+const mockApi = {
+  boot() { S.mock = true; S.cfg = { ad_reward: 3, max_vid: 60, links_min_level: 50, mute_seconds: 60, xp_per_level: 20, xp_msg: 10, xp_post: 10, prices: { silver: 99, gold: 299, diamond: 1299 }, packs: [{ p: 50, e: 25 }, { p: 150, e: 59 }, { p: 500, e: 149 }, { p: 1200, e: 299 }], gifts: { rose: 5, coffee: 10, heart: 20, crown: 100 } }; S.people = MOCK_USERS; S.screen = 'welcome'; },
+  async signup({ username, age, country }) { S.me = { id: 'me', username, age: Number(age), country, xp: 0, points: 20, rank: 'free', settings: {}, is_admin: true, verified: false, created_at: new Date().toISOString() }; S.uid = 'me'; S.people = [S.me, ...MOCK_USERS]; S.screen = 'app'; },
+  async login({ username }) { return mockApi.signup({ username, age: 24, country: 'مصر' }); },
+  logout() { S.me = null; S.uid = null; S.screen = 'welcome'; },
+  cfg() {}, people() {}, feed() { if (!S.posts.length) S.posts = [{ id: 1, author: 'u2', body: 'صباح الخير يا شباب ☀️', kind: 'text', created_at: new Date().toISOString() }, { id: 2, author: 'u4', body: 'شوفوا الغروب', kind: 'image', media_url: '', created_at: new Date().toISOString() }]; },
+  convs() { if (!S.convs.length) S.convs = [{ id: 'c1', other: 'u1', last: { id: 1, body: 'أهلا! نورت حكاوي', kind: 'text', created_at: new Date().toISOString() } }]; },
+  openChat(otherId) { S.convId = 'c-' + otherId; S.other = S.people.find((p) => p.id === otherId); S.messages = S.messages.length ? S.messages : [{ id: 1, sender: otherId, body: 'أهلا! نورت حكاوي - شات حرة 👋', kind: 'text', created_at: new Date().toISOString() }]; S.screen = 'chat'; },
+  messages() {},
+  async sendMessage(p) { if (p.kind === 'text' && LINK_RE.test(p.body) && levelOf(S.me.xp) < 50) throw new Error('link_blocked'); S.messages.push({ id: Date.now(), sender: 'me', body: p.body, kind: p.kind || 'text', media_url: p.media, gift: p.gift, created_at: new Date().toISOString() }); S.me.xp += 10; },
+  async sendPost(p) { if (LINK_RE.test(p.body) && levelOf(S.me.xp) < 50) throw new Error('link_blocked'); S.posts.unshift({ id: Date.now(), author: 'me', body: p.body, kind: p.kind || 'text', media_url: p.media, created_at: new Date().toISOString() }); S.me.xp += 10; },
+  async watchAd() { S.me.points += 3; return { points: S.me.points, reward: 3 }; },
+  adminStats() { S.stats = { users: 5, active_24h: 4, posts: 12, messages: 240, reports_open: 2, filtered_24h: 7, banned: 0 }; },
+  adminReports() { S.reports = [{ id: 1, target_kind: 'post', target_id: '3', reason: 'ترويج لتطبيقات خارجية', created_at: new Date().toISOString() }]; },
+  filterLog() { S.filterLog = [{ id: 1, user_id: 'u2', place: 'public', sample: 'حمّلوا التطبيق من t.me/xyz', created_at: new Date().toISOString() }]; },
+  adminAction() {},
+};
+
+/* ---------------- session ---------------- */
+async function loadSession() {
+  const { data } = await sb.auth.getUser();
+  if (!data || !data.user) { S.screen = 'welcome'; paint(); return; }
+  S.uid = data.user.id;
+  const { data: prof } = await sb.from('hk_profiles').select('*').eq('id', S.uid).maybeSingle();
+  await api.loadConfig();
+  if (!prof) { S.screen = 'complete'; paint(); return; }
+  S.me = prof;
+  S.admin = !!prof.is_admin;
+  await Promise.all([api.loadPeople(), api.loadFeed(), api.loadConvs(), api.loadBlocks()]);
+  api.touch();
+  S.screen = 'app';
+  paint();
+  subscribeRealtime();
+}
+
+let channel = null;
+function subscribeRealtime() {
+  if (!hasBackend() || channel) return;
+  channel = sb.channel('hk-live')
+    .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'hk_messages' }, (p) => {
+      const m = p.new;
+      if (S.screen === 'chat' && m.conversation_id === S.convId) {
+        if (!S.messages.find((x) => x.id === m.id)) { S.messages.push(m); paint(); scrollEnd(); }
+      }
+      api.loadConvs().then(() => { if (S.screen === 'app' && S.tab === 'msgs') paint(); });
+    })
+    .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'hk_posts' }, (p) => {
+      if (p.new.hidden) return;
+      if (S.posts.find((x) => x.id === p.new.id)) return;
+      S.posts.unshift(p.new);
+      if (S.screen === 'app' && S.tab === 'public') paint();
+    })
+    .subscribe();
+}
+
+/* ---------------- shell ---------------- */
+const logo = (size = 96) => `<div style="position:relative;width:${size}px;height:${size}px;flex:none">
+  <svg width="${size}" height="${size}" viewBox="0 0 100 100" aria-label="حكاوي - شات حرة">
+    <rect width="100" height="100" rx="24" fill="#5e2b40"/>
+    <path d="M22 28a14 14 0 0 1 14-14h28a14 14 0 0 1 14 14v26a14 14 0 0 1-14 14H46l-16 14V68h-8z" fill="#ef5d92" transform="translate(0,4)"/>
+  </svg>
+  <span style="position:absolute;inset:0;display:grid;place-items:center;padding-bottom:16%;color:#5e2b40;font-weight:800;font-size:${size * 0.44}px;line-height:1">ح</span></div>`;
+
+function paint() {
+  const root = document.getElementById('root');
+  let html = '';
+  if (S.screen === 'loading') html = `<div class="hk-welcome">${logo(96)}<p style="opacity:.8">جاري التحميل…</p></div>`;
+  else if (S.screen === 'welcome') html = viewWelcome();
+  else if (S.screen === 'signup' || S.screen === 'login') html = viewAuth(S.screen);
+  else if (S.screen === 'complete') html = viewComplete();
+  else if (S.screen === 'chat') html = viewChat();
+  else if (S.screen === 'admin') html = viewAdmin();
+  else html = viewApp();
+  root.innerHTML = `<div class="hk-wrap"><div class="hk">${html}${sheetHTML()}${S.toast ? `<div class="hk-toast">${esc(S.toast)}</div>` : ''}</div></div>`;
+  bind();
+}
+
+function sheetHTML() {
+  if (!S.sheet) return '';
+  const k = S.sheet;
+  let body = '';
+  if (k === 'terms') body = `<h3>شروط الاستخدام وسياسة الخصوصية</h3>
+    <div style="font-size:14px;line-height:1.7">
+    <p><b>السن:</b> التطبيق للي سنهم 19 سنة وأكتر. السن اللي بتختاره إعلان منك، ولازم يكون صح.</p>
+    <p><b>الشات:</b> الشات العام والخاص مجاني للكل. النقاط للهدايا والمتجر بس.</p>
+    <p><b>اللينكات:</b> اللينكات والأرقام واليوزرات وأسماء التطبيقات (واتس، تليجرام، سناب) مسموحة من مستوى 50 وأعلى بس. تحت كده الرسالة ما بتوصلش، يظهر تحذير، ويتكتم الحساب دقيقة.</p>
+    <p><b>الصور والفيديو:</b> كل صورة أو فيديو بيظهر قبلها تنبيه "للكبار فقط" مع تشغيل أو إغلاق، في العام والخاص.</p>
+    <p><b>ممنوع:</b> بيع أو شراء حسابات، تحويل فلوس، ترويج لتطبيقات، إساءة، محتوى جنسي مع قاصر، انتحال شخصية الإدارة.</p>
+    <p><b>الإدارة:</b> عمرها ما تطلب كلمة السر أو كود. أي حد يطلبها بلّغ عنه.</p>
+    <p><b>الخصوصية:</b> بنجمع اسم المستخدم والسن (مش تاريخ الميلاد) والدولة والاهتمامات والرسائل. بنستخدمها لتشغيل التطبيق وحمايته بس. البلاغات بتتراجع من الإدارة.</p>
+    <p><b>الحظر:</b> الإدارة تقدر تحظر أو تكتم حساب يخالف الشروط. لو الحظر غلط، فيه زر تواصل مع الدعم.</p>
+    </div>`;
+  if (k === 'report') body = `<h3>إبلاغ</h3>${REASONS.map((r) => `<button class="opt" data-act="do-report" data-reason="${esc(r)}">${esc(r)}</button>`).join('')}`;
+  if (k === 'gift') body = `<h3>ابعت هدية</h3><div class="hk-sub" style="margin-bottom:10px">نقاطك: ${S.me?.points ?? 0}</div>
+    ${GIFTS.map((g) => `<button class="opt" data-act="send-gift" data-gift="${g.k}"><span style="font-size:22px">${g.i}</span> ${g.n} · ${g.p} نقطة</button>`).join('')}`;
+  if (k === 'profile') {
+    const p = S.people.find((x) => x.id === S.sheetId) || {};
+    const lv = levelOf(p.xp);
+    body = `<div style="text-align:center">${avatar(p, 'lg')}<h3 style="margin:8px 0 2px">${nameHTML(p)}</h3>
+      <div class="hk-sub">${esc(p.country || '')} · ${esc(p.age || '')} سنة · مستوى ${lv} (${esc(tierOf(lv).n)})</div>
+      <div class="hk-sub" style="margin:8px 0">${esc(p.bio || '')}</div></div>
+      <button class="hk-btn" data-act="open-chat" data-id="${esc(p.id)}">💬 رسالة</button>
+      <button class="hk-btn ghost" style="margin-top:8px" data-act="report" data-kind="user" data-id="${esc(p.id)}">🚩 إبلاغ</button>
+      <button class="hk-btn ghost" style="margin-top:8px" data-act="toggle-block" data-id="${esc(p.id)}">${S.blocks.includes(p.id) ? 'فك الحظر' : '🚫 حظر'}</button>`;
+  }
+  if (k === 'chatmenu') body = `<h3>خيارات</h3>
+    <button class="opt" data-act="report" data-kind="user" data-id="${esc(S.other?.id || '')}">🚩 إبلاغ عن المستخدم</button>
+    <button class="opt" data-act="toggle-block" data-id="${esc(S.other?.id || '')}">${S.blocks.includes(S.other?.id) ? 'فك الحظر' : '🚫 حظر المستخدم'}</button>
+    <button class="opt" data-act="close-sheet">إغلاق</button>`;
+  if (k === 'ad') body = `<h3>إعلان</h3><div style="text-align:center;padding:20px 0"><div style="font-size:44px">📺</div><p class="hk-sub">اتفرج 5 ثواني وخد ${S.cfg?.ad_reward || 3} نقاط</p><div id="adcount" style="font-size:26px;font-weight:800">5</div></div>`;
+  return `<div class="hk-over${k === 'ad' ? ' mid' : ''}" data-act="close-sheet"><div class="hk-sheet" onclick="event.stopPropagation()">${body}</div></div>`;
+}
+
+/* ---------------- views: welcome + auth ---------------- */
+function viewWelcome() {
+  return `<div class="hk-welcome">${logo(120)}
+    <h1>حكاوي - شات حرة</h1>
+    <div style="opacity:.85;margin-bottom:26px">سهرة قهوة، وكلام حلو</div>
+    <button class="hk-btn" style="margin-bottom:10px" data-act="go-signup">إنشاء حساب</button>
+    <button class="hk-btn ghost" style="border-color:#fff5f9;color:#fff5f9" data-act="go-login">دخول</button>
+    <p style="font-size:12px;opacity:.7;margin-top:22px">الشات العام والخاص مجاني للكل.<br>للي سنهم 19 سنة وأكتر.</p>
+    <p style="font-size:11px;opacity:.55;margin-top:10px"><a href="#" data-act="terms" style="color:inherit;text-decoration:underline">الشروط وسياسة الخصوصية</a></p>
+  </div>`;
+}
+
+function viewAuth(mode) {
+  const isUp = mode === 'signup';
+  return `<div class="hk-body" style="padding:24px">
+    <button data-act="go-welcome" style="margin-bottom:10px">→ رجوع</button>
+    <div style="text-align:center;margin-bottom:14px"><div style="display:flex;justify-content:center">${logo(64)}</div><h2 style="margin:8px 0">${isUp ? 'إنشاء حساب جديد' : 'تسجيل الدخول'}</h2></div>
+    <input class="hk-in" id="a-user" placeholder="اسم المستخدم (عربي أو إنجليزي)" dir="auto" autocomplete="username">
+    <input class="hk-in" id="a-pass" type="password" placeholder="الباسورد" autocomplete="${isUp ? 'new-password' : 'current-password'}">
+    ${isUp ? `<input class="hk-in" id="a-pass2" type="password" placeholder="تأكيد الباسورد" autocomplete="new-password">` : ''}
+    ${isUp ? `<select class="hk-in" id="a-age"><option value="">السن (أقل سن 19 سنة)</option>${Array.from({ length: 52 }, (_, i) => 19 + i).map((a) => `<option value="${a}">${a === 70 ? '70 سنة وأكتر' : a + ' سنة'}</option>`).join('')}</select>
+    <select class="hk-in" id="a-country">${COUNTRIES.map((c) => `<option value="${c}">${c}</option>`).join('')}</select>
+    <label class="hk-row" style="margin-bottom:10px;font-size:14px"><input type="checkbox" id="a-terms"><span>أوافق على <a style="text-decoration:underline" data-act="terms">شروط الاستخدام وسياسة الخصوصية</a></span></label>` : ''}
+    <div class="hk-err" id="a-err"></div>
+    <button class="hk-btn" data-act="do-auth">${isUp ? 'إنشاء الحساب' : 'دخول'}</button>
+    <p class="hk-sub" style="text-align:center">${isUp ? 'مفيش كود على الموبايل. اسم مستخدم وباسورد بس.' : 'نسيت الباسورد؟ تواصل مع الدعم.'}</p>
+  </div>`;
+}
+
+function viewComplete() {
+  return `<div class="hk-body" style="padding:24px">
+    <h2>كمّل حسابك</h2><p class="hk-sub">حسابك موجود بس ناقصه البيانات.</p>
+    <input class="hk-in" id="a-user" placeholder="اسم المستخدم (عربي أو إنجليزي)" dir="auto">
+    <select class="hk-in" id="a-age"><option value="">السن (أقل سن 19 سنة)</option>${Array.from({ length: 52 }, (_, i) => 19 + i).map((a) => `<option value="${a}">${a} سنة</option>`).join('')}</select>
+    <select class="hk-in" id="a-country">${COUNTRIES.map((c) => `<option value="${c}">${c}</option>`).join('')}</select>
+    <div class="hk-err" id="a-err"></div>
+    <button class="hk-btn" data-act="do-complete">حفظ</button>
+  </div>`;
+}
+
+/* ---------------- app shell + tabs ---------------- */
+const TABS = [['people', '👥', 'أشخاص'], ['msgs', '💬', 'الرسائل'], ['public', '🌍', 'العام'], ['levels', '🏅', 'المستويات'], ['points', '⭐', 'النقاط'], ['me', '👤', 'حسابي']];
+const TITLES = { people: 'أشخاص', msgs: 'الرسائل', public: 'الشات العام', levels: 'المستويات والإطارات', points: 'نقاطي', me: 'حسابي' };
+
+function viewApp() {
+  const lv = levelOf(S.me.xp);
+  const body = S.tab === 'people' ? tabPeople() : S.tab === 'msgs' ? tabMsgs() : S.tab === 'public' ? tabPublic() : S.tab === 'levels' ? tabLevels() : S.tab === 'points' ? tabPoints() : tabMe();
+  return `<div class="hk-top">${logo(30)}<h1>${TITLES[S.tab]}</h1><span class="hk-chip" style="background:#ef5d9233;color:#fff5f9">مستوى ${lv}</span></div>
+    <div class="hk-body">${body}</div>
+    <div class="hk-nav">${TABS.map(([k, i, l]) => `<button class="${S.tab === k ? 'on' : ''}" data-act="tab" data-tab="${k}"><span>${i}</span><span>${l}</span></button>`).join('')}</div>`;
+}
+
+function tabPeople() {
+  const q = S.q.trim().toLowerCase();
+  const list = S.people.filter((p) => p.id !== S.uid && !S.blocks.includes(p.id))
+    .filter((p) => !q || p.username.toLowerCase().includes(q))
+    .filter((p) => S.fCountry === 'الكل' || p.country === S.fCountry)
+    .filter((p) => S.fInterest === 'الكل' || (p.interests || []).includes(S.fInterest));
+  return `<div class="hk-stories">${S.people.filter((p) => p.id !== S.uid).slice(0, 8).map((p) => `<div class="hk-story" data-act="open-profile" data-id="${esc(p.id)}">${avatar(p)}<div style="font-size:11px">${esc(p.username)}</div></div>`).join('')}</div>
+  ${S.me.rank === 'free' ? `<div class="hk-ad">📢 <span class="hk-grow">اشترك في رتبة فضي وشيل الإعلانات</span><button class="hk-btn sm dark" data-act="tab" data-tab="me">اعرف</button></div>` : ''}
+  <input class="hk-in" id="q" placeholder="🔍 ابحث بالاسم" value="${esc(S.q)}">
+  <div>${['الكل', 'مصر', 'السعودية', 'الإمارات', 'المغرب'].map((c) => `<button class="hk-chip btn ${S.fCountry === c ? 'on' : ''}" data-act="f-country" data-v="${c}">${c}</button>`).join('')}</div>
+  <div>${['الكل', ...INTERESTS].map((c) => `<button class="hk-chip btn ${S.fInterest === c ? 'on' : ''}" data-act="f-interest" data-v="${c}">${c}</button>`).join('')}</div>
+  <div class="hk-card hk-list" style="padding:4px 12px">
+    ${list.length === 0 ? '<div class="hk-sub" style="padding:14px 0">مفيش نتائج</div>' : ''}
+    ${list.map((p) => { const lv = levelOf(p.xp); return `<div class="hk-row" data-act="open-profile" data-id="${esc(p.id)}">
+      ${avatar(p)}
+      <div class="hk-grow"><div>${nameHTML(p)} ${p.verified ? '<span class="hk-badge">✔</span>' : ''} ${Date.now() - new Date(p.created_at).getTime() < 3 * 864e5 ? '<span class="hk-chip amb">عضو من أول يوم</span>' : ''} <span class="hk-chip">🏅 ${lv}</span></div>
+      <div class="hk-sub">${esc(p.country || '')} · ${esc(p.age)} سنة · ${p.hide_last_seen ? 'آخر ظهور مخفي' : 'آخر ظهور ' + timeAgo(p.last_seen)}</div></div>
+      <span>${RANK_ICON[p.rank] || ''}</span></div>`; }).join('')}
+  </div>`;
+}
+
+function tabMsgs() {
+  if (!S.convs.length) return `<div class="hk-card" style="text-align:center;padding:26px">💬<h3>مفيش محادثات لسه</h3><div class="hk-sub">افتح صفحة "أشخاص" وابعت رسالة لحد.</div><button class="hk-btn" style="margin-top:12px" data-act="tab" data-tab="people">أشخاص</button></div>`;
+  return `<div class="hk-card hk-list" style="padding:4px 12px">${S.convs.map((c) => {
+    const other = S.people.find((p) => p.id === c.other) || { username: 'مستخدم', xp: 0 };
+    const last = c.last;
+    return `<div class="hk-row" data-act="open-conv" data-conv="${esc(c.id)}" data-id="${esc(c.other)}">
+      ${avatar(other)}<div class="hk-grow"><div>${nameHTML(other)}</div>
+      <div class="hk-sub">${last ? esc((last.kind === 'gift' ? '🎁 هدية' : last.kind === 'image' ? '📷 صورة' : last.kind === 'video' ? '🎬 فيديو' : last.body)).slice(0, 46) : 'ابدا الكلام'}</div></div>
+      <div class="hk-sub" style="font-size:11px">${last ? timeAgo(last.created_at) : ''}</div></div>`; }).join('')}</div>`;
+}
+
+function mediaHTML(m) {
+  const key = (m.kind || 'img') + ':' + (m.id || Math.random());
+  const revealed = S.revealed && S.revealed.has(key);
+  if (!m.media_url) {
+    return `<div class="hk-thumb" style="background:linear-gradient(135deg,#9c4a63,#d98aa9)">${m.kind === 'video' ? '▶️' : '🖼'}</div>`;
+  }
+  if (!revealed) {
+    return `<div class="hk-cover"><div style="font-size:24px">🔞</div><div style="font-weight:700;margin:4px 0 8px">${m.kind === 'video' ? 'هذا فيديو للكبار فقط' : 'هذه صورة للكبار فقط'}</div>
+      <div style="display:flex;gap:8px;justify-content:center"><button class="hk-btn sm" data-act="uncover" data-key="${esc(key)}">تشغيل</button>
+      <button class="hk-btn sm ghost" style="border-color:#fff5f9;color:#fff5f9" data-act="uncover" data-key="${esc(key)}" data-hide="1">اغلاق</button></div></div>`;
+  }
+  if (m.kind === 'video') return `<video class="hk-media" src="${esc(m.media_url)}" controls playsinline></video>`;
+  return `<img class="hk-media" src="${esc(m.media_url)}" alt="">`;
+}
+
+function tabPublic() {
+  const composer = S.publicTerms
+    ? `<div class="hk-card" style="padding:10px">${S.media ? `<div class="hk-note">📎 ${S.media.kind === 'video' ? 'فيديو' : 'صورة'} جاهز — <a data-act="clear-media" style="text-decoration:underline">شيله</a></div>` : ''}
+      <div class="hk-row"><input class="hk-in" id="p-input" placeholder="اكتب في الشات العام…" style="margin:0" value="${esc(S.draftPost || '')}"><button class="hk-ic" style="background:#ffe0ec" data-act="attach" data-where="public">📷</button><button class="hk-send" data-act="send-post">➤</button></div></div>`
+    : `<div class="hk-card"><b>قبل أول مشاركة</b><div class="hk-sub" style="margin:6px 0">الشات العام مفتوح للكل. ممنوع السبام والنصب وبيع الحسابات، واللينكات من مستوى 50 وأعلى. كل صورة وفيديو بيظهر قبلها تنبيه للكبار.</div><button class="hk-btn" data-act="accept-public">موافق، أكتب</button></div>`;
+  return `${composer}
+  ${S.posts.length === 0 ? '<div class="hk-card hk-sub">الشات العام فاضي. ابدأ انت.</div>' : ''}
+  ${S.posts.map((p) => { const a = S.people.find((x) => x.id === p.author) || (p.author === S.uid ? S.me : { username: 'مستخدم', xp: 0 }); return `<div class="hk-card">
+    <div class="hk-row" style="margin-bottom:8px">${avatar(a, 'sm')}<div class="hk-grow"><div>${nameHTML(a)}</div><div class="hk-sub" style="font-size:11px">${timeAgo(p.created_at)}</div></div>
+      <button class="hk-ic" style="background:#ffe0ec" data-act="report" data-kind="post" data-id="${p.id}">🚩</button></div>
+    ${p.body ? `<div style="margin-bottom:8px;white-space:pre-wrap">${esc(p.body)}</div>` : ''}
+    ${p.kind !== 'text' ? mediaHTML(p) : ''}</div>`; }).join('')}`;
+}
+
+function tabLevels() {
+  const lv = levelOf(S.me.xp);
+  const per = S.cfg?.xp_per_level || 20;
+  const inLevel = (S.me.xp || 0) - (lv - 1) * per;
+  const pct = Math.min(100, Math.round((inLevel / per) * 100));
+  return `<div class="hk-lvhead">${avatar(S.me, 'lg')}
+    <div class="hk-grow"><div class="hk-lvnum">${lv} <span>/ 100</span></div><div class="hk-tname">${tierOf(lv).n}</div>
+    <div class="hk-xp" style="margin-top:8px"><div style="width:${pct}%"></div></div>
+    <div class="hk-sub" style="color:#fff5f9;opacity:.8;font-size:12px">${inLevel} / ${per} خبرة للمستوى الجاي</div></div></div>
+  <div class="hk-note">الخبرة: ${S.cfg?.xp_msg || 10} لكل رسالة، ${S.cfg?.xp_post || 10} لكل مشاركة عامة. الصورة الشخصية بعد مستوى 5.</div>
+  ${TIERS.map((t) => `<div class="hk-tier ${lv >= t.from && lv <= t.to ? 'cur' : lv > t.to ? 'lock' : ''}">
+    <div class="hk-av sm" style="${frameStyle(t.from)};background:#ef5d92"></div>
+    <div class="hk-grow"><b>${t.n}</b> <span class="hk-sub">مستوى ${t.from}${t.to !== t.from ? ' - ' + t.to : ''}</span>
+    ${t.note ? `<div class="hk-sub" style="font-size:12px">${t.note}</div>` : ''}</div>
+    ${lv >= t.from && lv <= t.to ? '<span class="hk-chip amb">انت هنا</span>' : ''}</div>`).join('')}`;
+}
+
+function tabPoints() {
+  return `<div class="hk-pts"><span class="hk-sub" style="color:#fff5f9;opacity:.8">رصيدك</span><b>${S.me.points ?? 0}</b><span style="font-size:13px;opacity:.8">نقطة</span></div>
+  <div class="hk-card"><b>النقاط بتعمل ايه؟</b><div class="hk-sub">الهدايا في الشات الخاص والمتجر. الشات العام والخاص مجانيين ومش بيكلفوا نقاط.</div></div>
+  <button class="hk-btn" data-act="watch-ad">📺 اتفرج على إعلان وخد ${S.cfg?.ad_reward || 3} نقاط</button>
+  <div class="hk-card" style="margin-top:12px"><b>باقات النقاط</b><div class="hk-grid" style="margin-top:10px">
+    ${(S.cfg?.packs || []).map((p) => `<div class="hk-pack"><div style="font-size:22px">⭐</div><b>${p.p}</b><div class="hk-sub">${p.e} جنيه</div><button class="hk-btn sm" style="margin-top:6px" data-act="buy-pack">اشتري</button></div>`).join('')}
+  </div><div class="hk-sub" style="margin-top:8px">الدفع لسه مش متاح في النسخة التجريبية.</div></div>
+  <div class="hk-card"><b>الهدايا</b>${GIFTS.map((g) => `<div class="hk-row" style="padding:6px 0"><span style="font-size:20px">${g.i}</span><div class="hk-grow">${g.n}</div><span class="hk-sub">${g.p} نقطة</span></div>`).join('')}</div>`;
+}
+
+function tabMe() {
+  const lv = levelOf(S.me.xp);
+  const s = S.me.settings || {};
+  return `<div class="hk-card"><div class="hk-row">${avatar(S.me, 'lg')}<div class="hk-grow"><div style="font-size:18px">${nameHTML(S.me)} ${S.me.verified ? '<span class="hk-badge">✔</span>' : ''}</div>
+    <div class="hk-sub">مستوى ${lv} · ${esc(tierOf(lv).n)} · ${RANK_ICON[S.me.rank]} ${RANK_NAMES[S.me.rank]}</div>
+    <div class="hk-sub">${esc(S.me.country || '')} · ${esc(S.me.age)} سنة</div></div></div>
+    <div class="hk-row" style="margin-top:12px"><div class="hk-grow hk-sub">النقاط</div><b>${S.me.points ?? 0}</b></div>
+    <div class="hk-row"><div class="hk-grow hk-sub">الخبرة</div><b>${S.me.xp || 0}</b></div></div>
+  <div class="hk-card"><b>الرتب</b>${['silver', 'gold', 'diamond'].map((r) => `<div class="hk-rank ${S.me.rank === r ? 'cur' : ''}">
+    <div class="hk-row"><b>${RANK_ICON[r]} ${RANK_NAMES[r]}</b><div class="hk-grow"></div><span class="hk-sub">${S.cfg?.prices?.[r] || 0} جنيه</span></div>
+    <ul>${RANK_FEATS[r].map((f) => `<li>${f}</li>`).join('')}</ul>
+    <button class="hk-btn sm ${S.me.rank === r ? 'ghost' : ''}" data-act="buy-rank" data-rank="${r}">${S.me.rank === r ? 'رتبتك الحالية' : 'ترقية'}</button></div>`).join('')}
+    <div class="hk-sub">الدفع لسه مش متاح في النسخة التجريبية.</div></div>
+  <div class="hk-card"><b>الإعدادات</b>
+    <div class="hk-row" style="padding:8px 0"><div class="hk-grow">إخفاء آخر ظهور</div><button class="hk-sw ${s.hide_last_seen ? 'on' : ''}" data-act="set-toggle" data-key="hide_last_seen"></button></div>
+    <div class="hk-row" style="padding:8px 0"><div class="hk-grow">الموثقين بس يقدروا يراسلوني</div><button class="hk-sw ${s.only_verified ? 'on' : ''}" data-act="set-toggle" data-key="only_verified"></button></div>
+    <div class="hk-row" style="padding:8px 0"><div class="hk-grow">رسائل مؤقتة (تختفي)</div><button class="hk-sw ${s.vanish ? 'on' : ''}" data-act="set-toggle" data-key="vanish"></button></div></div>
+  <div class="hk-card"><b>الدعوات</b><div class="hk-sub">قريبًا: لينك دعوة يجيب لك خبرة وأيام VIP لما صاحبك يبعت 3 رسايل.</div>
+    <button class="hk-btn sm" style="margin-top:8px" data-act="copy-invite">📋 انسخ لينك الدعوة</button></div>
+  <button class="hk-btn ghost" data-act="support">خدمة العملاء</button>
+  ${S.admin ? '<button class="hk-btn dark" style="margin-top:8px" data-act="admin-open">لوحة الإدارة</button>' : ''}
+  <button class="hk-btn ghost" style="margin-top:8px;margin-bottom:20px" data-act="logout">خروج</button>`;
+}
+
+/* ---------------- chat ---------------- */
+function viewChat() {
+  const o = S.other || { username: 'مستخدم', xp: 0 };
+  const lv = levelOf(o.xp);
+  return `<div class="hk-top"><button data-act="back">→</button>${avatar(o, 'sm')}
+    <h1 style="font-size:16px">${esc(o.username)}<div style="font-size:11px;opacity:.75;font-weight:400">مستوى ${lv} · ${tierOf(lv).n}${S.blocks.includes(o.id) ? ' · محظور' : ''}</div></h1>
+    <button class="hk-ic" data-act="chat-menu">⋯</button></div>
+  <div class="hk-msgs" id="msgs">
+    <div class="hk-note" style="margin:0 0 6px">الشات مجاني. ممنوع تحوّل فلوس لحد هنا. اللينكات من مستوى 50 وأعلى بس.</div>
+    ${S.messages.map((m) => {
+      const mine = m.sender === S.uid;
+      if (m.kind === 'gift') return `<div class="hk-m ${mine ? 'me' : 'them'}" style="text-align:center">🎁 ${esc(GIFTS.find((g) => g.k === m.gift)?.n || 'هدية')}<small>${clock(m.created_at)}</small></div>`;
+      return `<div class="hk-m ${mine ? 'me' : 'them'}">${m.kind !== 'text' ? mediaHTML(m) : ''}${m.body ? esc(m.body) : ''}<small>${clock(m.created_at)}</small></div>`;
+    }).join('')}
+  </div>
+  <div class="hk-compose">
+    <button class="hk-ic" style="background:#ffe0ec" data-act="gift">🎁</button>
+    <button class="hk-ic" style="background:#ffe0ec" data-act="attach" data-where="chat">📷</button>
+    <input id="m-input" placeholder="اكتب رسالة…" value="${esc(S.draftChat || '')}">
+    <button class="hk-send" data-act="send-msg">➤</button>
+  </div>
+  ${S.media ? `<div class="hk-note" style="margin:0;border-radius:0">📎 ${S.media.kind === 'video' ? 'فيديو' : 'صورة'} جاهز — <a data-act="clear-media" style="text-decoration:underline">شيله</a></div>` : ''}`;
+}
+function scrollEnd() { const el = $('#msgs'); if (el) el.scrollTop = el.scrollHeight; }
+
+/* ---------------- admin ---------------- */
+function viewAdmin() {
+  const t = S.adminTab;
+  const stats = S.stats || {};
+  let body = '';
+  if (t === 'reports') {
+    body = S.reports.length === 0 ? '<div class="hk-card hk-sub">مفيش بلاغات مفتوحة.</div>' : S.reports.map((r) => `<div class="hk-card">
+      <div class="hk-row"><b>${r.target_kind === 'post' ? 'منشور' : r.target_kind === 'message' ? 'رسالة' : 'مستخدم'} #${esc(r.target_id)}</b><div class="hk-grow"></div><span class="hk-sub" style="font-size:11px">${timeAgo(r.created_at)}</span></div>
+      <div class="hk-sub" style="margin:6px 0">${esc(r.reason)}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">
+        <button class="hk-chip btn" data-act="admin-action" data-id="${r.id}" data-do="delete">حذف</button>
+        <button class="hk-chip btn" data-act="admin-action" data-id="${r.id}" data-do="mute" data-min="60">كتم ساعة</button>
+        <button class="hk-chip btn" data-act="admin-action" data-id="${r.id}" data-do="mute" data-min="1440">كتم يوم</button>
+        <button class="hk-chip btn" data-act="admin-action" data-id="${r.id}" data-do="ban">حظر</button>
+        <button class="hk-chip btn" data-act="admin-action" data-id="${r.id}" data-do="ignore">تجاهل</button>
+      </div></div>`).join('');
+  } else if (t === 'settings') {
+    const f = (k, label) => `<div class="hk-row" style="padding:6px 0"><div class="hk-grow">${label}</div><input class="hk-in" id="c-${k}" value="${esc(S.cfg?.[k] ?? '')}" style="width:90px;margin:0;text-align:center"></div>`;
+    const priceRow = (r, label) => `<div class="hk-row" style="padding:6px 0"><div class="hk-grow">${label}</div><input class="hk-in" id="c-price_${r}" value="${esc(S.cfg?.prices?.[r] ?? '')}" style="width:90px;margin:0;text-align:center"></div>`;
+    body = `<div class="hk-card"><b>أرقام التطبيق</b>
+      ${f('ad_reward', 'مكافأة الإعلان (نقاط)')}
+      ${f('max_vid', 'أقصى طول فيديو (ثانية)')}
+      ${f('links_min_level', 'أقل مستوى يبعت لينك')}
+      ${f('mute_seconds', 'مدة الكتم عند المخالفة (ثانية)')}
+      ${f('xp_per_level', 'خبرة كل مستوى')}
+      ${f('xp_msg', 'خبرة الرسالة')}
+      ${f('xp_post', 'خبرة المشاركة العامة')}
+      ${priceRow('silver', 'سعر الفضي (جنيه)')}
+      ${priceRow('gold', 'سعر الذهبي (جنيه)')}
+      ${priceRow('diamond', 'سعر الماسي (جنيه)')}
+      <button class="hk-btn" style="margin-top:10px" data-act="admin-save">حفظ التغييرات</button>
+      <div class="hk-sub" style="margin-top:6px">التغيير بيظهر للناس على طول.</div></div>`;
+  } else if (t === 'filter') {
+    body = S.filterLog.length === 0 ? '<div class="hk-card hk-sub">مفيش رسائل اتحجبت.</div>' : S.filterLog.map((l) => `<div class="hk-card">
+      <div class="hk-row"><b>${esc((S.people.find((p) => p.id === l.user_id) || {}).username || l.user_id.slice(0, 6))}</b><div class="hk-grow"></div><span class="hk-sub" style="font-size:11px">${l.place === 'public' ? 'العام' : 'خاص'} · ${timeAgo(l.created_at)}</span></div>
+      <div class="hk-sub" style="margin-top:6px;direction:auto">${esc(l.sample)}</div></div>`).join('');
+  } else {
+    body = S.adminPeople.map((p) => `<div class="hk-card"><div class="hk-row">${avatar(p, 'sm')}<div class="hk-grow"><div>${nameHTML(p)} ${p.verified ? '<span class="hk-badge">✔</span>' : ''}</div>
+      <div class="hk-sub">مستوى ${levelOf(p.xp)} · ${RANK_NAMES[p.rank]}</div></div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">
+        ${['silver', 'gold', 'diamond'].map((r) => `<button class="hk-chip btn" data-act="admin-grant" data-id="${p.id}" data-rank="${r}">${RANK_NAMES[r]}</button>`).join('')}
+        <button class="hk-chip btn" data-act="admin-grant" data-id="${p.id}" data-verify="1">توثيق</button>
+      </div></div>`).join('');
+  }
+  return `<div class="hk-top"><button data-act="admin-back">→</button><h1>لوحة الإدارة</h1></div>
+  <div class="hk-body">
+    <div class="hk-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:12px">
+      ${[['أعضاء', stats.users], ['نشطين 24س', stats.active_24h], ['بلاغات', stats.reports_open], ['منشورات', stats.posts], ['رسايل', stats.messages], ['اتحجب 24س', stats.filtered_24h]].map(([l, v]) => `<div class="hk-stat"><b>${v ?? '-'}</b><span class="hk-sub" style="font-size:11px">${l}</span></div>`).join('')}
+    </div>
+    <div class="hk-tabs">${[['reports', 'بلاغات'], ['settings', 'الإعدادات'], ['filter', 'سجل الفلتر'], ['people', 'أعضاء']].map(([k, l]) => `<button class="hk-chip btn ${S.adminTab === k ? 'on' : ''}" data-act="admin-tab" data-tab="${k}">${l}</button>`).join('')}</div>
+    ${body}
+  </div>`;
+}
+
+/* ---------------- events ---------------- */
+function bind() { if (S.screen === 'chat') scrollEnd(); }
+
+function onClick(e) {
+  const el = e.target.closest('[data-act]');
+  if (!el) return;
+  const act = el.dataset.act;
+  e.preventDefault();
+  switch (act) {
+    case 'go-signup': S.screen = 'signup'; paint(); break;
+    case 'go-login': S.screen = 'login'; paint(); break;
+    case 'go-welcome': S.screen = 'welcome'; paint(); break;
+    case 'terms': S.sheet = 'terms'; paint(); break;
+    case 'close-sheet': S.sheet = null; paint(); break;
+    case 'do-auth': doAuth(); break;
+    case 'do-complete': doComplete(); break;
+    case 'tab': S.tab = el.dataset.tab; paint(); break;
+    case 'f-country': S.fCountry = el.dataset.v; paint(); break;
+    case 'f-interest': S.fInterest = el.dataset.v; paint(); break;
+    case 'open-profile': S.sheetId = el.dataset.id; S.sheet = 'profile'; paint(); break;
+    case 'open-chat': openChatWith(el.dataset.id); break;
+    case 'open-conv': openConv(el.dataset.conv, el.dataset.id); break;
+    case 'toggle-block': toggleBlock(el.dataset.id); break;
+    case 'report': S.reportTarget = { kind: el.dataset.kind, id: el.dataset.id }; S.sheet = 'report'; paint(); break;
+    case 'do-report': sendReport(el.dataset.reason); break;
+    case 'gift': S.sheet = 'gift'; paint(); break;
+    case 'send-gift': sendGift(el.dataset.gift); break;
+    case 'uncover': if (!el.dataset.hide) { S.revealed.add(el.dataset.key); paint(); } else { toast('اتقفل. اضغط تشغيل لو عايز تشوفه.'); } break;
+    case 'clear-media': S.media = null; paint(); break;
+    case 'attach': pickMedia(); break;
+    case 'send-msg': sendMsg(); break;
+    case 'send-post': sendPost(); break;
+    case 'accept-public': S.publicTerms = true; paint(); break;
+    case 'watch-ad': startAd(); break;
+    case 'buy-pack': case 'buy-rank': toast('الدفع لسه مش متاح في النسخة التجريبية.'); break;
+    case 'set-toggle': toggleSetting(el.dataset.key); break;
+    case 'copy-invite': copyInvite(); break;
+    case 'support': toast('خدمة العملاء: هنضيفها قبل الإطلاق.'); break;
+    case 'logout': api.logout(); break;
+    case 'back': S.screen = 'app'; S.tab = 'msgs'; S.media = null; paint(); api.loadConvs().then(() => paint()); break;
+    case 'chat-menu': S.sheet = 'chatmenu'; paint(); break;
+    case 'admin-open': S.screen = 'admin'; S.adminTab = 'reports'; paint(); loadAdmin(); break;
+    case 'admin-back': S.screen = 'app'; S.tab = 'me'; paint(); break;
+    case 'admin-tab': S.adminTab = el.dataset.tab; paint(); loadAdmin(); break;
+    case 'admin-action': adminAction(el); break;
+    case 'admin-grant': adminGrant(el); break;
+    case 'admin-save': adminSave(); break;
+  }
+}
+
+function onInput(e) {
+  if (e.target.id === 'm-input') { S.draftChat = e.target.value; return; }
+  if (e.target.id === 'p-input') { S.draftPost = e.target.value; return; }
+  if (e.target.id === 'q') {
+    S.q = e.target.value;
+    const pos = e.target.selectionStart;
+    paint();
+    const q = $('#q'); if (q) { q.focus(); q.setSelectionRange(pos, pos); }
+  }
+}
+function onKey(e) {
+  if (e.key === 'Enter' && e.target.id === 'm-input') { e.preventDefault(); sendMsg(); }
+  if (e.key === 'Enter' && e.target.id === 'p-input') { e.preventDefault(); sendPost(); }
+}
+
+/* ---------------- actions ---------------- */
+const userRe = /^[A-Za-z0-9\u0600-\u06FF_.]{3,20}$/;
+const weakPass = ['12345678', '123456789', 'password', '11111111', 'qwertyui', '1234567890'];
+
+async function doAuth() {
+  const mode = S.screen;
+  const username = ($('#a-user')?.value || '').trim();
+  const pass = $('#a-pass')?.value || '';
+  const err = $('#a-err');
+  const show = (m) => { if (err) err.textContent = m; };
+  show('');
+  if (!userRe.test(username)) return show('اسم المستخدم 3 حروف على الأقل، عربي أو إنجليزي، بدون مسافات (يسمح بـ _ و .)');
+  if (RESERVED.includes(username.toLowerCase())) return show('الاسم ده محجوز.');
+  if (pass.length < 8) return show('الباسورد 8 حروف على الأقل.');
+  if (weakPass.includes(pass.toLowerCase())) return show('الباسورد ده سهل. اختار واحد تاني.');
+  if (mode === 'signup') {
+    if (pass !== ($('#a-pass2')?.value || '')) return show('الباسوردين مش زي بعض.');
+    const age = $('#a-age')?.value;
+    if (!age) return show('اختار سنك. أقل سن 19 سنة.');
+    if (Number(age) < 19) return show('التطبيق للي سنهم 19 سنة وأكتر.');
+    if (!$('#a-terms')?.checked) return show('لازم توافق على الشروط وسياسة الخصوصية.');
+    try {
+      await api.signup({ username, password: pass, age, country: $('#a-country')?.value || 'مصر' });
+      S.tab = 'people'; S.screen = 'app'; paint(); toast('تم إنشاء الحساب. أهلا بيك!');
+    } catch (ex) { show(errText(ex)); }
+  } else {
+    try {
+      await api.login({ username, password: pass });
+      S.tab = 'people'; S.screen = 'app'; paint();
+    } catch (ex) { show(errText(ex)); }
+  }
+}
+
+async function doComplete() {
+  const username = ($('#a-user')?.value || '').trim();
+  const age = $('#a-age')?.value;
+  const err = $('#a-err');
+  if (!userRe.test(username)) return err && (err.textContent = 'اسم المستخدم 3 حروف على الأقل.');
+  if (!age || Number(age) < 19) return err && (err.textContent = 'أقل سن 19 سنة.');
+  try {
+    await api.completeProfile({ username, age, country: $('#a-country')?.value || 'مصر' });
+    S.tab = 'people'; S.screen = 'app'; paint();
+  } catch (ex) { if (err) err.textContent = errText(ex); }
+}
+
+async function openChatWith(id) {
+  try { S.sheet = null; await api.openChat(id); } catch (ex) { toast(errText(ex)); }
+}
+async function openConv(convId, otherId) {
+  S.convId = convId;
+  S.other = S.people.find((p) => p.id === otherId) || null;
+  try { await api.loadMessages(); S.screen = 'chat'; paint(); } catch (ex) { toast(errText(ex)); }
+}
+async function toggleBlock(id) {
+  try {
+    if (S.blocks.includes(id)) { await api.unblock(id); toast('اتفك الحظر.'); }
+    else { await api.block(id); toast('اتحظر.'); }
+    S.sheet = null; paint();
+  } catch (ex) { toast(errText(ex)); }
+}
+async function sendReport(reason) {
+  const t = S.reportTarget || {};
+  try {
+    await api.report(t.kind || 'post', t.id || '', reason);
+    S.sheet = null; paint(); toast('تم إرسال البلاغ. شكرًا.');
+  } catch (ex) { toast(errText(ex)); }
+}
+async function sendGift(giftKey) {
+  const g = GIFTS.find((x) => x.k === giftKey);
+  if ((S.me.points || 0) < g.p) { S.sheet = null; paint(); return toast('نقاطك مش كفاية. شوف إعلان أو اشتري نقاط.'); }
+  try {
+    await api.sendMessage({ kind: 'gift', gift: giftKey, body: '' });
+    S.me.points -= g.p; S.sheet = null; paint();
+  } catch (ex) { toast(errText(ex)); }
+}
+function pickMedia() {
+  const inp = document.createElement('input');
+  inp.type = 'file'; inp.accept = 'image/*,video/*';
+  inp.onchange = async () => {
+    const f = inp.files && inp.files[0];
+    if (!f) return;
+    if (f.size > 8 * 1024 * 1024) return toast('الملف أكبر من 8 ميجا. صغّره وجرب تاني.');
+    let seconds = null;
+    if (f.type.startsWith('video')) {
+      seconds = await videoLen(f);
+      if (seconds && seconds > (S.cfg?.max_vid || 60)) return toast('الفيديو أطول من ' + (S.cfg?.max_vid || 60) + ' ثانية.');
+    }
+    try {
+      toast('جاري الرفع…');
+      S.media = await api.upload(f, seconds);
+      paint();
+    } catch (ex) { toast(errText(ex)); }
+  };
+  inp.click();
+}
+function videoLen(file) {
+  return new Promise((res) => {
+    const v = document.createElement('video');
+    v.preload = 'metadata';
+    v.onloadedmetadata = () => { URL.revokeObjectURL(v.src); res(Math.round(v.duration)); };
+    v.onerror = () => res(null);
+    v.src = URL.createObjectURL(file);
+  });
+}
+async function sendMsg() {
+  const input = $('#m-input');
+  const body = (input?.value || '').trim();
+  if (!body && !S.media) return;
+  if (body && SCAM_RE.test(body)) {
+    toast('الرسالة اتحجبت: ممنوع طلب أو تحويل فلوس على الشات. ما تحوّلش فلوس لحد هنا.');
+    if (input) input.value = '';
+    return;
+  }
+  if (body && LINK_RE.test(body) && levelOf(S.me.xp) < (S.cfg?.links_min_level || 50)) {
+    toast('اللينكات والأرقام واليوزرات وأسماء التطبيقات للمستوى 50 وأعلى بس. الرسالة ما اتبعتتش وانت مكتوم دقيقة.');
+    if (input) input.value = '';
+    return;
+  }
+  const payload = { body, kind: S.media ? S.media.kind : 'text', media: S.media?.url, seconds: S.media?.seconds };
+  try {
+    await api.sendMessage(payload);
+    S.media = null; S.draftChat = ''; S.me.xp = (S.me.xp || 0) + (S.cfg?.xp_msg || 10);
+    paint(); scrollEnd();
+  } catch (ex) { toast(errText(ex)); }
+}
+async function sendPost() {
+  const input = $('#p-input');
+  const body = (input?.value || '').trim();
+  if (!body && !S.media) return;
+  if (body && SCAM_RE.test(body)) {
+    toast('الرسالة اتحجبت: ممنوع طلب أو تحويل فلوس على الشات. ما تحوّلش فلوس لحد هنا.');
+    if (input) input.value = '';
+    return;
+  }
+  if (body && LINK_RE.test(body) && levelOf(S.me.xp) < (S.cfg?.links_min_level || 50)) {
+    toast('اللينكات والأرقام واليوزرات وأسماء التطبيقات للمستوى 50 وأعلى بس. الرسالة ما اتبعتتش وانت مكتوم دقيقة.');
+    if (input) input.value = '';
+    return;
+  }
+  const payload = { body, kind: S.media ? S.media.kind : 'text', media: S.media?.url, seconds: S.media?.seconds };
+  try {
+    await api.sendPost(payload);
+    S.media = null; S.draftPost = ''; S.me.xp = (S.me.xp || 0) + (S.cfg?.xp_post || 10);
+    paint();
+  } catch (ex) { toast(errText(ex)); }
+}
+function startAd() {
+  S.sheet = 'ad'; paint();
+  let n = 5;
+  const tick = setInterval(() => {
+    n -= 1;
+    const el = document.getElementById('adcount');
+    if (el) el.textContent = n > 0 ? String(n) : '✓';
+    if (n <= 0) {
+      clearInterval(tick);
+      api.watchAd().then(() => { S.sheet = null; paint(); toast('اتضاف ' + (S.cfg?.ad_reward || 3) + ' نقاط'); })
+        .catch((ex) => { S.sheet = null; paint(); toast(errText(ex)); });
+    }
+  }, 1000);
+}
+async function toggleSetting(key) {
+  const s = { ...(S.me.settings || {}) };
+  s[key] = !s[key];
+  try { await api.saveSettings({ [key]: s[key] }); paint(); } catch (ex) { toast(errText(ex)); }
+}
+function copyInvite() {
+  const link = location.origin + location.pathname + '?ref=' + encodeURIComponent(S.me.username);
+  (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(() => toast('اتنسخ لينك الدعوة'), () => toast(link));
+}
+
+/* ---------------- admin actions ---------------- */
+async function loadAdmin() {
+  try {
+    if (S.adminTab === 'reports') await api.adminReports();
+    if (S.adminTab === 'filter') await api.adminFilterLog();
+    if (S.adminTab === 'people') await api.adminPeople();
+    await api.adminStats();
+    paint();
+  } catch (ex) { toast(errText(ex)); }
+}
+async function adminAction(el) {
+  const id = Number(el.dataset.id);
+  const doIt = el.dataset.do;
+  try {
+    if (doIt === 'ignore') await api.adminAction(id, 'ignore');
+    else if (doIt === 'delete') await api.adminAction(id, 'delete');
+    else if (doIt === 'ban') await api.adminAction(id, 'ban');
+    else if (doIt === 'mute') await api.adminAction(id, 'mute', Number(el.dataset.min || 60));
+    toast('تم.');
+    await loadAdmin();
+  } catch (ex) { toast(errText(ex)); }
+}
+async function adminGrant(el) {
+  try {
+    if (el.dataset.rank) await api.adminGrant(el.dataset.id, el.dataset.rank);
+    if (el.dataset.verify) await api.adminGrant(el.dataset.id, null, null, true);
+    toast('تم.'); await loadAdmin();
+  } catch (ex) { toast(errText(ex)); }
+}
+async function adminSave() {
+  const num = (id) => { const v = $('#' + id)?.value; return v === '' || v == null ? null : Number(v); };
+  const patch = {};
+  ['ad_reward', 'max_vid', 'links_min_level', 'mute_seconds', 'xp_per_level', 'xp_msg', 'xp_post'].forEach((k) => {
+    const v = num('c-' + k);
+    if (v != null && !isNaN(v)) patch[k] = v;
+  });
+  const prices = {};
+  ['silver', 'gold', 'diamond'].forEach((r) => {
+    const v = num('c-price_' + r);
+    if (v != null && !isNaN(v)) prices[r] = v;
+  });
+  if (Object.keys(prices).length) patch.prices = { ...(S.cfg?.prices || {}), ...prices };
+  try { await api.adminSetConfig(patch); toast('اتحفظ.'); paint(); } catch (ex) { toast(errText(ex)); }
+}
+
+/* ---------------- start ---------------- */
+S.revealed = new Set();
+S.sheetId = null;
+document.addEventListener('click', onClick);
+document.addEventListener('input', onInput);
+document.addEventListener('keydown', onKey);
+paint();
+api.boot().catch((e) => { S.screen = 'welcome'; paint(); toast(errText(e)); });
+
+/* ---------------- dev preview hooks (تشتغل بس في وضع المعاينة بدون Supabase) ---------------- */
+setTimeout(() => {
+  if (!S.mock || !location.hash) return;
+  const h = location.hash.slice(1);
+  const tabs = ['people', 'msgs', 'public', 'levels', 'points', 'me'];
+  if (h === 'signup' || h === 'login') { S.screen = h; paint(); return; }
+  mockApi.signup({ username: 'مونتي', age: 24, country: 'مصر' }).then(() => {
+    if (tabs.includes(h)) { S.screen = 'app'; S.tab = h; paint(); }
+    if (h === 'chat') { S.screen = 'app'; S.tab = 'msgs'; mockApi.convs(); mockApi.openChat('u1'); paint(); }
+    if (h === 'admin') { S.screen = 'admin'; S.adminTab = 'reports'; paint(); loadAdmin(); }
+  });
+}, 400);
+
+</script>
+</body>
+</html>
